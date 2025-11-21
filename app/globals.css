@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+}
+
+:root {
+  --foreground: #000000;
+  --background: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: #ffffff;
+    --background: #000000;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-black text-zinc-50 antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
